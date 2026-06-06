@@ -13,7 +13,7 @@
 - [🐛 Report Issues](https://github.com/Fppps/Win12/issues)
 
 ### Contributors:
-1.Fppps(Author and Owner)
+1. Fppps(Author and Owner)
 2. WL2SAA
 3. TheRealArchitect
 
