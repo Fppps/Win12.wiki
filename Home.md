@@ -23,6 +23,9 @@ Have questions or want to contribute? Check out the [GitHub Discussions](https:/
 
 This project is shared under an unspecified license. Check the repository for more details.
 
+## Purpose
+Our purpose is to build this web project. which needs a lot of people to do it also needs a lot of fixes. because the owner may lose creativity fast. That is why some contributors are here on every repository. it is to maintain control
+
 ---
 
-*Last updated: June 6, 2026*
+*Last updated: June 11, 2026*
