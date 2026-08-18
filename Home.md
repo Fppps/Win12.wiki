@@ -12,7 +12,7 @@ Welcome to the **Win12** project documentation!
 - **Homepage**: [https://fppps.github.io/Win12/](https://fppps.github.io/Win12/)
 - **Primary Language**: HTML
 - **Default Branch**: `main`
-- **Status**: Active (last updated: June 6, 2026)
+- **Status**: Active (last updated: August 18, 2026)
 
 ## Disclaimer:
 This project is not affiliated with Microsoft in any-way. does not count as a real hardware. it is considered a concept mock-up.  
@@ -27,8 +27,8 @@ This project is shared under an unspecified license. Check the repository for mo
 Our purpose is to build this web project. which needs a lot of people to do it also needs a lot of fixes. because the owner may lose creativity fast. That is why some contributors are here on every repository. it is to maintain control
 
 ## Details:
-An open-source public template Windows 12 that is a concept mock-up and not affiliated with Microsoft in any-way that explores more apps, more hypes, and more features. that 1H07 needs a lot of people
+An open-source public template Windows 12 that is a concept mock-up and not affiliated with Microsoft in any-way that explores more apps, more hypes, and more features.
 
 ---
 
-*Last updated: June 11, 2026*
+*Last updated: August 18, 2026*
