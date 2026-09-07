@@ -3,32 +3,26 @@
 Welcome to the **Win12** project documentation!
 
 ## Overview
-
-**Win12** is a template repository that brings a Windows 12-inspired interface to the web. It's designed to simulate a modern Windows desktop experience directly in your browser.
+**Win12** is an open-source template repository designed to simulate a modern Windows 12-inspired desktop experience directly in your web browser. 
 
 ## Repository Information
-
 - **Repository**: [Fppps/Win12](https://github.com/Fppps/Win12)
 - **Homepage**: [https://fppps.github.io/Win12/](https://fppps.github.io/Win12/)
 - **Primary Language**: HTML
 - **Default Branch**: `main`
-- **Status**: Active (last updated: August 18, 2026)
+- **Status**: Active (as of September 2026)
 
-## Disclaimer:
-This project is not affiliated with Microsoft in any-way. does not count as a real hardware. it is considered a concept mock-up.  
-
-Have questions or want to contribute? Check out the [GitHub Discussions](https://github.com/Fppps/Win12/discussions) tab!
-
-## License
-
-This project is shared under an unspecified license. Check the repository for more details.
+## Disclaimer
+This project is a concept mock-up for educational and entertainment purposes. It is not affiliated with, endorsed by, or sponsored by Microsoft Corporation.
 
 ## Purpose
-Our purpose is to build this web project. which needs a lot of people to do it also needs a lot of fixes. because the owner may lose creativity fast. That is why some contributors are here on every repository. it is to maintain control
+The Win12 project aims to explore the potential of web-based OS interfaces by integrating new apps, features, and modern design trends. As an open-source project, we rely on community collaboration to maintain, refine, and expand the platform. We welcome contributions from developers interested in helping keep the project active and innovative.
 
-## Details:
-An open-source public template Windows 12 that is a concept mock-up and not affiliated with Microsoft in any-way that explores more apps, more hypes, and more features.
+## Get Involved
+Have questions or want to contribute? Join the conversation on our [GitHub Discussions](https://github.com/Fppps/Win12/discussions) board.
+
+## License
+This project is shared under an open-source license. Please check the repository root for specific licensing details.
 
 ---
-
-*Last updated: August 18, 2026*
+*Last updated: September 7, 2026*
